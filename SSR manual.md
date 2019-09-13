@@ -9,7 +9,7 @@
 
 Enjoy! ^_^
 
-# Install & configuration step by step
+# Installation & configuration step by step
 ## Desktop Configuration
 SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 
