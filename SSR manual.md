@@ -15,7 +15,7 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 
 ### Windows下安装步骤
 1. 下载zip压缩包，并解压
-[Win客户端下载链接](https://raw.githubusercontent.com/wiki/shadowsocks/shadowsocks-windows/releases/download/4.1.7.1/Shadowsocks-4.1.7.1.zip)
+[Win客户端下载链接](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.1.7.1/Shadowsocks-4.1.7.1.zip)
 
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win0.jpg' width='60%'/>
 
@@ -36,7 +36,9 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 
 ### MacOSX
 1. OSX系统下，下载安装并启动该客户端 
-   [MaxOSX客户端下载链接](https://raw.githubusercontent.com/wiki/shadowsocks/ShadowsocksX-NG/releases/download/v1.8.2/ShadowsocksX-NG.app.1.8.2.zip)
+   [MaxOSX客户端下载链接](https://github.com/shadowsocks/ShadowsocksX-NG/releases/download/v1.8.2/ShadowsocksX-NG.app.1.8.2.zip)
+   或者 
+   [Outline客户端](https://itunes.apple.com/app/outline-app/id1356178125)
 2. 复制ss口令, 格式: “ss://YWVzLxxxxxxxxxxxxxxxxxx” 到系统剪切板。
 3. 在桌面右上角任务栏找到飞机形状图标，如下图所式。点击该图标. 选中 "Import Server URLs from Pasteboard"
    
@@ -51,13 +53,14 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 
 ### Linux
 可参考如下[教程](https://zhuanlan.zhihu.com/p/47706985)。后面会更新。
-
+- [SS Linux下载](https://github.com/shadowsocks/shadowsocks-qt5/wiki/Installation#gnulinux)
+- [Outline客户端下载](https://raw.githubusercontent.com/Jigsaw-Code/outline-releases/master/client/stable/Outline-Client.AppImage)
 ## Mobile Configuration
 ### Android
 1. 下载方式三选一，下载后在安卓手机上安装
-- [apk安装包下载](https://raw.githubusercontent.com/wiki/shadowsocks/shadowsocks-android/releases/download/v4.8.3/shadowsocks--universal-4.8.3.apk) (推荐)
+- [apk安装包下载](https://github.com/shadowsocks/shadowsocks-android/releases/download/v4.8.3/shadowsocks--universal-4.8.3.apk) (推荐)
 - [Google Play下载链接](https://play.google.com/store/apps/details?id=com.github.shadowsocks)
-- [Outline安卓客户端下载链接](https://raw.githubusercontent.com/wiki/Jigsaw-Code/outline-releases/blob/master/client/Outline.apk?raw=true)
+- [Outline安卓客户端下载链接](https://github.com/Jigsaw-Code/outline-releases/blob/master/client/Outline.apk?raw=true)
 
 2. 复制ss口令, 格式: “ss://YWVzLxxxxxxxxxxxxxxxxxx” 到系统剪切板
 3. 点击右上角➕号，选择 从剪切板导入
