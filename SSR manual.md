@@ -35,7 +35,8 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 6. 配置成功。欢迎来到墙外的世界！
 
 ### MacOSX
-1. OSX系统下，下载。安装并启动该客户端 [MaxOSX客户端下载链接](https://raw.githubusercontent.com/wiki/shadowsocks/ShadowsocksX-NG/releases/download/v1.8.2/ShadowsocksX-NG.app.1.8.2.zip)
+1. OSX系统下，下载安装并启动该客户端 
+   [MaxOSX客户端下载链接](https://raw.githubusercontent.com/wiki/shadowsocks/ShadowsocksX-NG/releases/download/v1.8.2/ShadowsocksX-NG.app.1.8.2.zip)
 2. 复制ss口令, 格式: “ss://YWVzLxxxxxxxxxxxxxxxxxx” 到系统剪切板。
 3. 在桌面右上角任务栏找到飞机形状图标，如下图所式。点击该图标. 选中 "Import Server URLs from Pasteboard"
    
