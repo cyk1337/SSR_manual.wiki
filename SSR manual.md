@@ -12,10 +12,11 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 1. 下载zip压缩包，并解压
 [Win客户端下载链接](https://raw.githubusercontent.com/wiki/shadowsocks/shadowsocks-windows/releases/download/4.1.7.1/Shadowsocks-4.1.7.1.zip)
 
-![win](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win0.jpg)
+<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win0.jpg' width='60%'/>
 2. 双击exe文件打开，在任务栏右下角找到飞机状图标双击打开
  
 ![win](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win1.jpg)
+
 3. 复制ss口令, 格式: “ss://YWVzLxxxxxxxxxxxxxxxxxx” 到剪切板，然后如下图所示，从剪切板导入
 
 ![win](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win2.jpg)
