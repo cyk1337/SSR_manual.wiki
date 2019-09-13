@@ -14,11 +14,16 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 
 ![win](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win0.jpg)
 2. 双击exe文件打开，在任务栏右下角找到飞机状图标双击打开
+ 
 ![win](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win1.jpg)
-1. 复制ss口令, 格式: “ss://YWVzLxxxxxxxxxxxxxxxxxx” 到剪切板，然后如下图所示，从剪切板导入
+3. 复制ss口令, 格式: “ss://YWVzLxxxxxxxxxxxxxxxxxx” 到剪切板，然后如下图所示，从剪切板导入
+
 ![win](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win2.jpg)
+
 4. 修改系统代理模式为PAC模式，如下图所示
-![win](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win3.jpg)
+   
+<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win3.jpg' width='0.8'/>
+
 5. 如图，在服务器选项中，确保导入的配置被选中。
 6. 配置成功。欢迎来到墙外的世界！
 
@@ -43,11 +48,11 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 [Google Play下载链接](https://play.google.com/store/apps/details?id=com.github.shadowsocks)
 [Outline安卓客户端下载链接](https://raw.githubusercontent.com/wiki/Jigsaw-Code/outline-releases/blob/master/client/Outline.apk?raw=true)
 2. 
-![android](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad0.jpg)
-![android](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad1.jpg)
-![android](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad2.jpg)
-![android](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad3.jpg)
-![android](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad4.jpg)
-![android](https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad5.jpg)
+<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad0.jpg' width='0.2'/>
+<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad1.jpg' width='0.3'/>
+<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad2.jpg' width='0.4'/>
+<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad3.jpg' width='0.5'/>
+<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad4.jpg' width='0.6'/>
+<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad5.jpg' width='0.7'/>
 
 ### iPhone
