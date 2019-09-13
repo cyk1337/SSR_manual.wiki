@@ -11,6 +11,7 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 ### Windows下安装步骤
 1. 下载zip压缩包，并解压
 [Win客户端下载链接](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.1.7.1/Shadowsocks-4.1.7.1.zip)
+
 ![win](https://github.com/cyk1337/SSR_manual/tree/master/img/win0.jpg)
 2. 双击exe文件打开，在任务栏右下角找到飞机状图标双击打开
 ![win](https://github.com/cyk1337/SSR_manual/tree/master/img/win1.jpg)
