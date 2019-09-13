@@ -20,16 +20,16 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win0.jpg' width='60%'/>
 
 2. 双击exe文件打开，在任务栏右下角找到飞机状图标双击打开
-3. 
+
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win1.jpg'/>
 
 3. 复制ss口令, 格式: “ss://YWVzLxxxxxxxxxxxxxxxxxx” 到剪切板，然后如下图所示，从剪切板导入
 
-<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win2.jpg' width='50%'/>
+<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win2.jpg' width='60%'/>
 
 4. 修改系统代理模式为PAC模式，如下图所示
    
-<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win3.jpg' width='50%'/>
+<img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/win3.jpg' width='60%'/>
 
 5. 如图，在服务器选项中，确保导入的配置被选中。
 6. 配置成功。欢迎来到墙外的世界！
@@ -39,10 +39,14 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 [MaxOSX客户端下载链接]（https://raw.githubusercontent.com/wiki/shadowsocks/ShadowsocksX-NG/releases/download/v1.8.2/ShadowsocksX-NG.app.1.8.2.zip）
 2. 复制ss口令, 格式: “ss://YWVzLxxxxxxxxxxxxxxxxxx” 到系统剪切板。
 3. 在桌面右上角任务栏找到飞机形状图标，如下图所式。点击该图标. 选中 "Import Server URLs from Pasteboard"
+   
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/mac0.jpg' width='40%'/>
+
 4. 同时在第二栏选择 Proxy Auto Configure Mode
 5. 如下图，在server栏确保刚才导入的服务器信息被勾选。
+ 
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/mac1.jpg' width='50%'/>
+
 6. 连接成功！欢迎来到外面的世界！
 
 ### Linux
@@ -59,6 +63,7 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 3. 点击右上角➕号，选择 从剪切板导入
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad0.jpg' width='40%'/>
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad1.jpg' width='40%'/>
+ 
 4. 编辑导入的服务器配置，选择 跳过局域网及中国大陆地址。 
 
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad2.jpg' width='40%'/>
