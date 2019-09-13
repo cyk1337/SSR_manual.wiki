@@ -50,12 +50,20 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 [Google Play下载链接](https://play.google.com/store/apps/details?id=com.github.shadowsocks)
 [Outline安卓客户端下载链接](https://raw.githubusercontent.com/wiki/Jigsaw-Code/outline-releases/blob/master/client/Outline.apk?raw=true)
 
+2. 复制ss口令, 格式: “ss://YWVzLxxxxxxxxxxxxxxxxxx” 到系统剪切板
+3. 点击右上角➕号，选择 从剪切板导入
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad0.jpg' width='40%'/>
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad1.jpg' width='40%'/>
+4. 编辑导入的服务器配置，选择 跳过局域网及中国大陆地址。 
+
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad2.jpg' width='40%'/>
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad3.jpg' width='40%'/>
+
+5. 确认连接，添加信任。
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad4.jpg' width='40%'/>
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad5.jpg' width='40%'/>
 
+6. 连接成功!
 
 ### iPhone
+待更新。
