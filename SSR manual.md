@@ -1,6 +1,5 @@
-# SSR manual
 
-## Preliminary
+# Preliminary
 约法三章：
 1. 本着自由平等公正公开的原则，本账号仅限cyk及其好友使用，
 2. 为方便大家使用，账号暂时**不限速**，每个账号可登陆**1-3台设备**同时在线。
@@ -10,6 +9,7 @@
 
 Enjoy! ^_^
 
+# Install & configuration step by step
 ## Desktop Configuration
 SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 
@@ -72,3 +72,6 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 
 ### iPhone
 待更新。
+
+# Misc
+其他问题请咨询cyk本人。
