@@ -57,4 +57,5 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad4.jpg' width='40%'/>
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad5.jpg' width='40%'/>
 
+
 ### iPhone
