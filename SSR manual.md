@@ -75,8 +75,9 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 
 6. 连接成功!
 
-### iPhone
-待更新。
+### iOS
+iOS客户端下载方式如下[教程](https://crifan.github.io/scientific_network_summary/website/server_client_mode/ss_client/client_ios.html).
+
 
 # Misc
-其他问题请咨询cyk本人。
+- 其他问题请咨询cyk本人。
