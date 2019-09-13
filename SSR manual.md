@@ -47,7 +47,7 @@ SSR支持多平台，包括MacOSX，Linux，Windows，配置方法如下。
 [apk安装包下载](https://raw.githubusercontent.com/wiki/shadowsocks/shadowsocks-android/releases/download/v4.8.3/shadowsocks--universal-4.8.3.apk)
 [Google Play下载链接](https://play.google.com/store/apps/details?id=com.github.shadowsocks)
 [Outline安卓客户端下载链接](https://raw.githubusercontent.com/wiki/Jigsaw-Code/outline-releases/blob/master/client/Outline.apk?raw=true)
-2. 
+
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad0.jpg' width='0.2'/>
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad1.jpg' width='0.3'/>
 <img src='https://raw.githubusercontent.com/wiki/cyk1337/SSR_manual/img/ad2.jpg' width='0.4'/>
